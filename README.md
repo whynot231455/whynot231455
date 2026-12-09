@@ -30,7 +30,7 @@
   <a href="https://www.behance.net/noeljosephvarghese">
     <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
   </a>
-  <a href="https://www.pinterest.com/why_not_231455/">
+  <a href="https://www.pinterest.com/why_not_231455/](https://www.pinterest.com/why_not_231455/my-work/">
     <img src="https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" />
   </a>
   <a href="mailto:noeljosephvarghese@gmail.com">
