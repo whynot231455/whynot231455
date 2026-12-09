@@ -24,6 +24,9 @@
 ## 🌐 Portfolio & Links
 
 <p align="center">
+  <a href="https://noeljosephvarghese.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/noel-joseph-varghese-576507273/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -60,19 +63,3 @@
 </p>
 
 ---
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whynot231455/whynot231455/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/whynot231455/whynot231455/output/github-contribution-grid-snake.svg" />
-    <img alt="contribution snake animation" src="https://raw.githubusercontent.com/whynot231455/whynot231455/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  ⭐ <i>If you like my work, feel free to star my repositories and connect with me!</i>
-</p>
