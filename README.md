@@ -1,8 +1,8 @@
 <h1 align="center">Hey 👋, I'm Noel Joseph Varghese</h1>
-<h3 align="center">🚀 AI Engineer | Building Real-World Products</h3>
+<h3 align="center">🚀 AI Product Engineer | LLM Apps, Agentic Workflows & RAG</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4C0BE5&center=true&vCenter=true&width=560&lines=BTech+AI+%26+Robotics+Student;Building+CTRL%2BBLCK+%E2%80%94+Smart+Web+Blocker;Turning+ideas+into+real%2C+usable+products" alt="typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4C0BE5&center=true&vCenter=true&width=620&lines=AI+Product+Engineer+in+the+UAE;Building+LLM+apps%2C+agents+%26+RAG+systems;I+design+%2B+build+AI+products+end+to+end" alt="typing animation" />
 </p>
 
 <p align="center">
@@ -13,11 +13,19 @@
 
 ## 🧠 About Me
 
-- 🎓 BTech AI & Robotics Student  
-- 💡 Passionate about **AI & Product Building**  
-- 🚀 Currently building **Ctrl+Block – A Smart Web Blocker Chrome Extension**  
-- 📈 Always exploring ways to turn ideas into **real, usable products**  
-- ⚡ Strong interest in **automation, ML systems & scalable apps**
+- 🤖 AI Product Engineer building production LLM applications, agentic workflows and enterprise RAG systems
+- 🎨 Also a product designer — Figma, design systems, and front-end (React / TypeScript), so what I design, I can ship
+- 🎓 B.Tech in AI & Robotics, VIT Chennai
+- 📍 Based in Sharjah, UAE
+- 🔭 Currently building **Job Fit Ranker** — a Chrome extension that scores jobs out of 100 against your resume
+
+---
+
+## 🚀 Featured Projects
+
+- **[Job Fit Ranker](https://github.com/whynot231455/job-bot/tree/main/extension)** — Chrome extension that scores each job 0–100 against your resume with an explainable breakdown (skills, qualifications, experience, role, location) and hard gates. Built on TypeSafe's Jev API with configurable weights and local re-ranking.
+- **[Hybrid Agentic RAG](https://github.com/whynot231455/hybrid-agentic-rag)** — Hybrid BM25 + dense retrieval with Reciprocal Rank Fusion, citation-backed answers and grounding guardrails. FastAPI, LangChain, ChromaDB, Docker; runs cloud or on-prem from one codebase.
+- **[CTRL+BLCK](https://github.com/whynot231455/web-blocker)** — Smart website blocker Chrome extension with focus sessions, per-site access windows and stats. Next.js + Supabase.
 
 ---
 
@@ -46,8 +54,11 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,html,css,js,python,java,figma&perline=7" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,fastapi,aws,docker,postgres,figma&perline=10" alt="tech stack" />
 </p>
+
+**AI:** LangChain · LangGraph · RAG (hybrid search, reranking) · Tool/Function Calling · ChromaDB · Ollama · Dataiku
+**Cloud:** AWS (Lambda, API Gateway, DynamoDB, RDS, S3, Cognito, CDK) · GitHub Actions · Docker
 
 ---
 
